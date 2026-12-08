@@ -1,0 +1,139 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap");
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: "DM Sans", sans-serif;
+    background: #f5f4ef;
+  }
+
+  ::selection {
+    background: #d6a959;
+    color: #172124;
+  }
+}
+
+@layer components {
+  .hero-grid {
+    background-image:
+      linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+    background-size: 72px 72px;
+    mask-image: linear-gradient(to right, black, transparent 65%);
+  }
+
+  .eyebrow {
+    color: #a87928;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.26em;
+    text-transform: uppercase;
+  }
+
+  .section-title {
+    color: #172124;
+    font-size: clamp(2.35rem, 5vw, 3.75rem);
+    font-weight: 600;
+    letter-spacing: -0.04em;
+    line-height: 1.04;
+  }
+
+  .section-title span {
+    color: #af7f2e;
+    font-family: "DM Serif Display", serif;
+    font-style: italic;
+    font-weight: 400;
+  }
+
+  .service-card::after {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 54px;
+    height: 54px;
+    border-top-left-radius: 100%;
+    background: rgba(214, 169, 89, 0.12);
+    content: "";
+    transition: 0.5s ease;
+  }
+
+  .service-card:hover::after {
+    width: 84px;
+    height: 84px;
+    background: rgba(214, 169, 89, 0.2);
+  }
+
+  .field {
+    display: block;
+    color: rgba(255, 255, 255, 0.52);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+  }
+
+  .field input,
+  .field select {
+    display: block;
+    width: 100%;
+    margin-top: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 10px;
+    outline: none;
+    background: rgba(255, 255, 255, 0.06);
+    padding: 13px 14px;
+    color: white;
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: normal;
+    text-transform: none;
+    transition: border-color 0.2s;
+  }
+
+  .field input:focus,
+  .field select:focus {
+    border-color: #d6a959;
+  }
+
+  .field input::placeholder {
+    color: rgba(255, 255, 255, 0.3);
+  }
+
+  .field option {
+    color: #172124;
+  }
+
+  .footer-title {
+    margin-bottom: 16px;
+    color: rgba(255, 255, 255, 0.86);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+  }
+
+  .footer-link {
+    display: block;
+    width: fit-content;
+    margin-top: 10px;
+    color: rgba(255, 255, 255, 0.42);
+    font-size: 12px;
+    transition: color 0.2s;
+  }
+
+  .footer-link:hover {
+    color: #d6a959;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-grid {
+    background-size: 48px 48px;
+  }
+}
