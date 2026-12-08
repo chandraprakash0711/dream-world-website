@@ -1,0 +1,12 @@
+
+{
+  "title": "Dream World | Security & Automation",
+  "description": "Integrated CCTV surveillance, fire alarm, access control and building automation solutions for homes and businesses.",
+  "language": "en",
+  "robots": {
+    "index": true
+  },
+  "icons": {
+    "icon": "/favicon.png"
+  }
+}
