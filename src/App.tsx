@@ -227,6 +227,10 @@ export default function App() {
                 <p className="text-[10px] font-bold uppercase tracking-[0.25em] text-[#293134]/65">Protect what matters</p>
                 <h2 className="mt-5 max-w-[560px] text-[39px] font-semibold leading-[1.05] tracking-[-0.04em] text-[#172124] md:text-[54px]">Let’s secure your space, the right way.</h2>
                 <p className="mt-5 max-w-[480px] text-sm leading-6 text-[#243033]/70">Tell us what you need. Our team will contact you to arrange a no-obligation site survey.</p>
+                <div className="mt-7 flex flex-col items-start gap-3">
+                  <a href="tel:+917304024963" className="rounded-full border border-[#172124]/20 px-5 py-3 text-sm font-bold text-[#172124] transition hover:bg-[#172124] hover:text-white">+91 73040 24963</a>
+                  <a href="mailto:chandraprakash@dreamworldtech.in" className="text-sm font-semibold text-[#172124]/75 transition hover:text-[#172124]">chandraprakash@dreamworldtech.in</a>
+                </div>
               </div>
               <form onSubmit={submit} className="rounded-2xl bg-[#172124] p-5 text-white shadow-2xl md:p-7">
                 {sent ? (
@@ -262,7 +266,7 @@ export default function App() {
 
       <footer className="bg-[#10181b] px-5 pb-8 pt-16 text-white md:px-8">
         <div className="mx-auto max-w-[1280px]">
-          <div className="grid gap-12 border-b border-white/10 pb-12 md:grid-cols-[1.4fr_.6fr_.6fr]">
+          <div className="grid gap-12 border-b border-white/10 pb-12 sm:grid-cols-2 lg:grid-cols-[1.4fr_.6fr_.6fr_.7fr]">
             <div>
               <a href="#" className="flex items-center gap-3">
                 <span className="grid size-10 place-items-center rounded-full border border-[#d6a959]/40"><Icon name="shield" className="size-5 text-[#d6a959]" /></span>
@@ -277,6 +281,11 @@ export default function App() {
             <div>
               <p className="footer-title">Company</p>
               {["Why Dream World", "Our clients", "How it works", "Contact us"].map((item) => <a key={item} href={item === "Our clients" ? "#clients" : item === "How it works" ? "#process" : item === "Contact us" ? "#contact" : "#about"} className="footer-link">{item}</a>)}
+            </div>
+            <div>
+              <p className="footer-title">Contact</p>
+              <a href="tel:+917304024963" className="footer-link">+91 73040 24963</a>
+              <a href="mailto:chandraprakash@dreamworldtech.in" className="footer-link break-all">chandraprakash@dreamworldtech.in</a>
             </div>
           </div>
           <div className="flex flex-col justify-between gap-3 pt-7 text-[10px] uppercase tracking-[0.13em] text-white/30 sm:flex-row">
